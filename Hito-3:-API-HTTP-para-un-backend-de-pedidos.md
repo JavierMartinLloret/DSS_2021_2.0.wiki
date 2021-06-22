@@ -41,7 +41,7 @@ En primer lugar se planteó este diagrama de clases cuando no teníamos diseñad
 ![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Diagrama%20de%20Clases%20_Primera%20Actualizacion.png)
 
 Posteriormente definimos las dos clases y cambiamos la representación, ahora el user se relaciona con la cafetería y esta esta clase la que gestiona todo el pedido. Como cada pedido puede componerse de menús y productos sueltos, por tanto utilizamos el patrón composite.
-![]()
+![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Diagrama%20UML_Segunda%20Actualizacion.png)
 
 Finalmente se añaden las clases EmailVerificator y UserSecurityManager para completar la clase User, además se añade OrderWithUserAndDate para poder unificar las clases User Cafetería y Pedido.
 ![]()
