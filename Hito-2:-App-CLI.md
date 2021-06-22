@@ -3,3 +3,4 @@ En este hito hemos trabajado en los menús de los clientes, actualmente trabajam
 Debemos destacar que en este hito todos los productos se recogen en un único fichero ya que solo consideramos una única cafetería. De cara al futuro del proyecto será necesario usar diferentes ficheros ya que no todas las cafeterías tienen los mismos productos y por su puesto su stock no es compartido.
 
 ## DIAGRAMA DE CLASES
+![](data/Imagenes/Primer diagrama de clases (1).jpeg)
