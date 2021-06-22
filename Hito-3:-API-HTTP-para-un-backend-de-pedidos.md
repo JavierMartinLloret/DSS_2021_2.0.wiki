@@ -38,7 +38,7 @@ Esta clase nos sirve para relacionar el cliente con un pedido para una determina
 También se incluye un diagrama de secuencias a modo de pequeña demostración del funcionamiento del sistema.
 # DIAGRAMA DE CLASES
 En primer lugar se planteó este diagrama de clases cuando no teníamos diseñado ni la clase usuario ni la clase cafetería.
-![]()
+![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Diagrama%20de%20Clases%20_Primera%20Actualizacion.png)
 
 Posteriormente definimos las dos clases y cambiamos la representación, ahora el user se relaciona con la cafetería y esta esta clase la que gestiona todo el pedido. Como cada pedido puede componerse de menús y productos sueltos, por tanto utilizamos el patrón composite.
 ![]()
