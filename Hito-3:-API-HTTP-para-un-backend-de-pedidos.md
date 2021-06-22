@@ -44,8 +44,5 @@ Posteriormente definimos las dos clases y cambiamos la representación, ahora el
 ![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Diagrama%20UML_Segunda%20Actualizacion.png)
 
 Finalmente se añaden las clases EmailVerificator y UserSecurityManager para completar la clase User, además se añade OrderWithUserAndDate para poder unificar las clases User Cafetería y Pedido.
-![]()
+![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Diagrama_UML_Clases_Tercera%20Actualizacion.png)
 
-# DIAGRAMA DE SECUENCIA
-
-![]()
