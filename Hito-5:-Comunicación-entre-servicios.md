@@ -10,6 +10,9 @@ Ahora el Hito 5 permite devolver el dinero de un pedido, controlando la reposici
 *  RefundBalance: Es un endpoint que, al cancelar un pedido devuelve el coste a la tarjeta del usuario. 
 
 ## CloseOrder 
-Función que finaliza el pedido, que permite cerrar el pedido e iniciar el proceso de pago. Esta función llama a GetCreditCardBalance para asegurar que el cliente tiene saldo suficiente para pagar el pedido, después llama a PagosConfirm, el pago se confirma y se finaliza el proceso
+Función que finaliza el pedido, que permite cerrar el pedido e iniciar el proceso de pago. Esta función llama a GetCreditCardBalance para asegurar que el cliente tiene saldo suficiente para pagar el pedido, después llama a PagosConfirm, el pago se confirma y se finaliza el proceso.
+
+## Diagrama de Secuencias. Realizar un Pedido.
+![](https://github.com/JavierMartinLloret/DSS_2021_2.0/blob/main/data/Imagenes/Secuencia%20BQH.png)
 
 
