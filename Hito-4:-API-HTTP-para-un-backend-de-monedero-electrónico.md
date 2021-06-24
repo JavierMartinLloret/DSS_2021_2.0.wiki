@@ -30,7 +30,7 @@ Es la clase que se utiliza para gestionar todo lo relacionado con tarjetas de cr
 
 * PutCreditCard:  Simula la pasarela de pago.
 
-* GetCreditBalance: Partiendo del email del usuario, devuelve el dinero que tiene disponible.
+* GetCreditCardBalance: Partiendo del email del usuario, devuelve el dinero que tiene disponible.
 
 
 
